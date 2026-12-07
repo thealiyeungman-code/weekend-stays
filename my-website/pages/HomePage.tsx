@@ -1,0 +1,29 @@
+// ds-page-plan: docs/plans/pages/WeekendStays.md b69c92e40be824487010fc90bf5bc6f0ab42812e861e8e1f0fbda66e6115cfa6
+import { useState } from "react";
+import type { ChangeEvent } from "react";
+import { Button } from "@/components/Button";
+import { Card } from "@/components/Card";
+import { ContentSwitcher } from "@/components/ContentSwitcher";
+import { Link } from "@/components/Link";
+import { Search } from "@/components/Search";
+import { Tag } from "@/components/Tag";
+import { Text } from "@/components/Text";
+import { Tile } from "@/components/Tile";
+import "./HomePage.css";
+
+export default function HomePage() {
+  const [searchQuery, setSearchQuery] = useState("");
+  const [grovelandFavorite, setGrovelandFavorite] = useState(false);
+  const [jeonjuFavorite, setJeonjuFavorite] = useState(false);
+  const query = searchQuery.trim().toLowerCase();
+  const hideGroveland = query.length > 0 && !"groveland, california".includes(query);
+  const hideJeonju = query.length > 0 && !"jeonju, korea".includes(query);
+  const searchStatus = hideGroveland && hideJeonju ? "No stays found." : "";
+  const handleSearchChange = (event: ChangeEvent<HTMLInputElement>) => {
+    setSearchQuery(event.target.value);
+  };
+  const handleSearchClick = () => {};
+  const toggleGrovelandFavorite = () => setGrovelandFavorite((value) => !value);
+  const toggleJeonjuFavorite = () => setJeonjuFavorite((value) => !value);
+  return (<main className="page-Home"><section className="page-Home__header" data-section="header"><Text key="brand" variant={"title"}>{"Weekend Stays"}</Text><Link key="home-link" href={"/"}>{"Home"}</Link><Link key="listing-link" href={"/listing"}>{"Listing Detail"}</Link><Link key="booking-link" href={"/booking"}>{"Booking Confirmation"}</Link></section><section className="page-Home__hero" data-section="hero"><Text key="hero-title" as={"h1"} variant={"title"}>{"Start Your Trip with Airbnb"}</Text><ContentSwitcher key="service-switcher" label={"Choose a service"} defaultValue={"all"} items={[{"id":"all","label":"All"},{"id":"homes","label":"Homes"},{"id":"hotels","label":"Hotels"},{"id":"experience","label":"Experience"},{"id":"services","label":"Services"}]}></ContentSwitcher><Search key="stay-search" label={"Where"} placeholder={"Search destinations"} value={searchQuery} onChange={handleSearchChange}></Search><Button key="search-button" variant={"primary"} size={"m"} onClick={handleSearchClick}>{"Search"}</Button></section><section className="page-Home__reservations" data-section="reservations"><Text key="reservations-title" as={"h2"} variant={"title"}>{"Your reservations"}</Text><Card key="reservation-card"><Text key="reservation-kicker" tone={"secondary"} variant={"body-sm"}>{"Your reservation"}</Text><Text key="reservation-status" variant={"body"}>{"CANCELED"}</Text><Text key="reservation-name" variant={"body"}>{"tiny house, tiny farm"}</Text><Text key="reservation-code" tone={"secondary"} variant={"body-sm"}>{"Reservation code: XMPQKAPZ6D"}</Text></Card></section><section className="page-Home__stays" data-section="stays"><Text key="stays-title" as={"h2"} variant={"title"}>{"Stay in Seoul"}</Text><Tag key="stay-chip-hotels" tone={"info"}>{"Hotels"}</Tag><Tag key="stay-chip-motel" tone={"neutral"}>{"Motel"}</Tag><Tag key="stay-chip-guesthouse" tone={"neutral"}>{"Guesthouse"}</Tag><Tag key="stay-chip-resort" tone={"neutral"}>{"Resort"}</Tag><Tile key="groveland-card" variant={"base"} hidden={hideGroveland}><Text key="groveland-place" variant={"body"}>{"Groveland, California"}</Text><Text key="groveland-area" tone={"secondary"} variant={"body-sm"}>{"Yosemite National Park"}</Text><Text key="groveland-dates-price" variant={"body-sm"}>{"Oct 23 - 28 · $289 night"}</Text><Text key="groveland-rating" variant={"body-sm"}>{"★ 4.91"}</Text><Button key="groveland-favorite" variant={"tertiary"} size={"s"} aria-label={"Favorite Groveland"} onClick={toggleGrovelandFavorite} aria-pressed={grovelandFavorite}>{"♡ Save"}</Button><Link key="groveland-detail-link" href={"/listing"}>{"View stay"}</Link></Tile><Tile key="jeonju-card" variant={"base"} hidden={hideJeonju}><Text key="jeonju-place" variant={"body"}>{"Jeonju, Korea"}</Text><Text key="jeonju-area" tone={"secondary"} variant={"body-sm"}>{"MOM House"}</Text><Text key="jeonju-dates-price" variant={"body-sm"}>{"Dec 5 - 7 · $64 night"}</Text><Text key="jeonju-rating" variant={"body-sm"}>{"★ 4.78"}</Text><Button key="jeonju-favorite" variant={"tertiary"} size={"s"} aria-label={"Favorite Jeonju"} onClick={toggleJeonjuFavorite} aria-pressed={jeonjuFavorite}>{"♡ Save"}</Button><Link key="jeonju-detail-link" href={"/listing"}>{"View stay"}</Link></Tile><Text key="search-status" variant={"body"} tone={"secondary"} children={searchStatus}></Text></section><section className="page-Home__inspiration" data-section="inspiration"><Text key="inspiration-title" as={"h2"} variant={"title"}>{"Inspiration for future getaways"}</Text><ContentSwitcher key="inspiration-tabs" label={"Inspiration category"} defaultValue={"popular"} items={[{"id":"popular","label":"Popular"},{"id":"arts-culture","label":"Arts & culture"},{"id":"beach","label":"Beach"},{"id":"mountains","label":"Mountains"},{"id":"outdoors","label":"Outdoors"},{"id":"things","label":"Things to do"},{"id":"travel-tips","label":"Travel tips & inspiration"},{"id":"apartments","label":"Airbnb-friendly apartments"}]}></ContentSwitcher></section><section className="page-Home__footer" data-section="footer"><Text key="copyright" tone={"secondary"} variant={"body-sm"}>{"© 2026 Airbnb, Inc."}</Text><Link key="footer-home" href={"/"} size={"sm"}>{"Home"}</Link><Link key="footer-listing" href={"/listing"} size={"sm"}>{"Listing Detail"}</Link><Link key="footer-booking" href={"/booking"} size={"sm"}>{"Booking Confirmation"}</Link></section></main>);
+}

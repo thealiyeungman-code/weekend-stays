@@ -1,0 +1,39 @@
+.page-Home {
+  display: grid;
+  gap: calc(var(--spacing) * 10);
+  padding-block: calc(var(--spacing) * 10);
+  padding-inline: calc(var(--spacing) * 12);
+  max-width: 100%;
+  margin-inline: auto;
+}
+.page-Home__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 4);
+  flex-wrap: wrap;
+}
+.page-Home__hero {
+  display: grid;
+  gap: calc(var(--spacing) * 4);
+  padding-block: calc(var(--spacing) * 8);
+}
+.page-Home__stays {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: calc(var(--spacing) * 6);
+}
+.page-Home__reservations {
+  display: grid;
+  gap: calc(var(--spacing) * 4);
+}
+.page-Home__inspiration {
+  display: grid;
+  gap: calc(var(--spacing) * 4);
+}
+.page-Home__footer {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 4);
+  flex-wrap: wrap;
+}

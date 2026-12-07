@@ -1,0 +1,36 @@
+.page-Booking {
+  display: grid;
+  gap: calc(var(--spacing) * 10);
+  padding-block: calc(var(--spacing) * 10);
+  padding-inline: calc(var(--spacing) * 12);
+  max-width: 100%;
+  margin-inline: auto;
+}
+.page-Booking__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 4);
+  flex-wrap: wrap;
+}
+.page-Booking__title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 4);
+  flex-wrap: wrap;
+}
+.page-Booking__steps {
+  display: grid;
+  gap: calc(var(--spacing) * 4);
+}
+.page-Booking__summary {
+  display: grid;
+  gap: calc(var(--spacing) * 4);
+}
+.page-Booking__footer {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 4);
+  flex-wrap: wrap;
+}
