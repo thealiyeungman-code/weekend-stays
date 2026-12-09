@@ -1,36 +1,33 @@
 .page-Booking {
-  display: grid;
-  gap: calc(var(--spacing) * 10);
-  padding-block: calc(var(--spacing) * 10);
-  padding-inline: calc(var(--spacing) * 12);
-  max-width: 100%;
+  position: relative;
+  width: 1440px;
+  height: 2234px;
   margin-inline: auto;
+  overflow: hidden;
+  background: var(--color-surface);
+  color: var(--color-text);
 }
-.page-Booking__header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: calc(var(--spacing) * 4);
-  flex-wrap: wrap;
-}
-.page-Booking__title-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: calc(var(--spacing) * 4);
-  flex-wrap: wrap;
-}
-.page-Booking__steps {
-  display: grid;
-  gap: calc(var(--spacing) * 4);
-}
-.page-Booking__summary {
-  display: grid;
-  gap: calc(var(--spacing) * 4);
-}
+
+.page-Booking__nav,
+.page-Booking__main,
 .page-Booking__footer {
-  display: flex;
-  align-items: center;
-  gap: calc(var(--spacing) * 4);
-  flex-wrap: wrap;
+  position: absolute;
+}
+
+.page-Booking__nav {
+  inset: 0 auto auto 0;
+  width: 1440px;
+  height: 80px;
+}
+
+.page-Booking__main {
+  inset: 117px auto auto 215px;
+  width: 1010px;
+  height: 747px;
+}
+
+.page-Booking__footer {
+  inset: 1134px auto auto 0;
+  width: 1440px;
+  height: 1100px;
 }

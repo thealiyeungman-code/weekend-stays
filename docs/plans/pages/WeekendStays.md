@@ -1,14 +1,50 @@
 ---
 kind: page
 site: WeekendStays
-revision: 2
+revision: 3
 status: approved
-source_ref: my-docs/specs/plan.md; https://www.figma.com/design/HCfFMTSNsQGTeU0w984r1B/Airbnb-UI-Kit--Community-?node-id=320-2744; https://www.figma.com/design/HCfFMTSNsQGTeU0w984r1B/Airbnb-UI-Kit--Community-?node-id=320-3059; https://www.figma.com/design/HCfFMTSNsQGTeU0w984r1B/Airbnb-UI-Kit--Community-?node-id=320-3511
+source_ref: https://www.figma.com/design/HCfFMTSNsQGTeU0w984r1B/Airbnb-UI-Kit--Community-?node-id=320-2744; https://www.figma.com/design/HCfFMTSNsQGTeU0w984r1B/Airbnb-UI-Kit--Community-?node-id=320-3059; https://www.figma.com/design/HCfFMTSNsQGTeU0w984r1B/Airbnb-UI-Kit--Community-?node-id=320-3511; user-supplied PNG assets for Hero, Listing gallery and bedrooms
 facts_complete: true
 open_questions: 0
 ---
 
-# Weekend Stays - website assembly plan
+# Weekend Stays - exact-fidelity assembly plan revision 3
+
+## Exact-fidelity contract
+
+Revision 3 replaces the current simplified composition. Vercel is not complete until the rendered 1440 px pages reproduce the supplied Figma frames, including all visible copy, image crops, card counts, icons, spacing, typography, surfaces, shadows, hover/focus/selected behavior, horizontal scrolling and footer content.
+
+The following rules apply:
+
+- Use the eight supplied source PNGs at their original resolution. Do not crop them from the downscaled full-page reference screenshots.
+- Use the Figma MCP local asset server for any remaining vector or image layers that are not among the supplied PNGs.
+- Preserve the frame-specific dimensions and positions recorded below. Use existing layout tokens where values map exactly; record and obtain approval for any missing exact token before substituting a nearby value.
+- Do not use the current simplified two-card Home layout, empty image regions, single reservation, shortened footer or one-column Booking layout.
+- Treat the attached Markdown example files as format examples only. Their copy, counts and test-file Figma links are not implementation sources.
+- Do not claim completion from a passing build. Compare fresh 1440 px browser screenshots against fresh Figma frame screenshots and record remaining differences.
+
+### Supplied image mapping
+
+| Source PNG | Project asset name | Intended use | Source size |
+|---|---|---|---|
+| `Start Your Trip with Airbnb.png` | `hero-beach-house` | Home hero background | 1440 x 680 |
+| `Container.png` | `listing-main-room` | Listing gallery main image and Booking summary thumbnail | 1280 x 1280 |
+| `Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 2.png` | `listing-photo-2` | Listing gallery upper middle | supplied original |
+| `Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 3.png` | `listing-photo-3` | Listing gallery lower middle | supplied original |
+| `Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 5.png` | `listing-photo-4` | Listing gallery upper right | supplied original |
+| `Image.png` | `listing-photo-5` | Listing gallery lower right | 622 x 568 |
+| `Image (Bedroom1, 1 Queen sized bed).png` | `bedroom-1` | Bedroom card 1 | 638 x 425 |
+| `Image (Bedroom 2).png` | `bedroom-2` | Bedroom card 2 | 638 x 425 |
+
+### Verified frame geometry
+
+| Page | Figma node | Frame | Required structure |
+|---|---|---|---|
+| Home | `320:2744` | 1440 x 3367 | Navigation 1440 x 80; Hero 1440 x 680; four reservation cards; twelve stay cards in three rows of four; Inspiration; three-column footer |
+| Listing | `320:3059` | 1440 x 3601 | Navigation; title and actions; 1280 x 567.303 gallery; 653 px information column; 372.328 px reservation card; Inspiration; footer |
+| Booking | `320:3511` | 1440 x 2234 | Navigation 1440 x 80; centered 1010 x 747 booking section with a 540 px left column and 390 px right column; Inspiration; footer |
+
+The Figma motion query returned no node-level animation data for any of the three frames. Visual effects such as image cropping, rounded corners, borders and shadows still must match the rendered frames.
 
 ## Inputs
 

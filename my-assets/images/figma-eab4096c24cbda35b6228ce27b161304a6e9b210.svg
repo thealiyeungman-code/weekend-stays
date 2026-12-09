@@ -1,0 +1,30 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="10.0763" height="21.1866" viewBox="0 0 10.0763 21.1866" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="l_d_390">
+<path id="l_d_391" d="M2.34045 0C2.88371 0.191823 3.07541 0.447755 3.17129 0.895494C3.24963 1.2616 4.6734 6.33691 4.817 6.94094C4.89683 7.27673 4.83292 7.54857 4.72115 7.8204C4.65568 7.97969 0.375445 20.5788 0.375445 20.5788C0.375445 20.5788 0.271621 20.9786 7.22706e-07 21.1866C0.351829 21.1866 0.591741 20.8866 0.743631 20.6787C0.932288 20.4205 9.85867 8.22015 9.95463 7.96427C10.0506 7.70838 10.1145 7.48448 10.0505 7.26058C9.98652 7.03668 6.91579 1.12948 6.66038 0.703656C6.37259 0.22387 5.95679 0.0959113 5.44502 0.0959113C4.93328 0.0959113 2.85165 0.02433 2.34045 0Z" fill="url(#paint0_linear_340_3018)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_340_3018" x1="-0.0559363" y1="0.0319857" x2="-0.0559363" y2="21.2705" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F46693"/>
+<stop offset="0.01" stop-color="#F75B91"/>
+<stop offset="0.02" stop-color="#FA518F"/>
+<stop offset="0.03" stop-color="#FC5690"/>
+<stop offset="0.05" stop-color="#FF5B90"/>
+<stop offset="0.07" stop-color="#F95589"/>
+<stop offset="0.09" stop-color="#F45081"/>
+<stop offset="0.18" stop-color="#F95684"/>
+<stop offset="0.26" stop-color="#FF5B88"/>
+<stop offset="0.29" stop-color="#FF6493"/>
+<stop offset="0.31" stop-color="#FF6C9E"/>
+<stop offset="0.33" stop-color="#FF6EA2"/>
+<stop offset="0.34" stop-color="#FF71A7"/>
+<stop offset="0.35" stop-color="#FF85B1"/>
+<stop offset="0.36" stop-color="#FF99BB"/>
+<stop offset="0.48" stop-color="#FB9CC0"/>
+<stop offset="0.6" stop-color="#F79FC5"/>
+<stop offset="0.68" stop-color="#FBAACB"/>
+<stop offset="0.76" stop-color="#FFB4D2"/>
+<stop offset="0.88" stop-color="#FFB8D5"/>
+<stop offset="1" stop-color="#FFBCD8"/>
+</linearGradient>
+</defs>
+</svg>

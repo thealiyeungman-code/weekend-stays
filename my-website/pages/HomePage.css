@@ -1,39 +1,47 @@
 .page-Home {
-  display: grid;
-  gap: calc(var(--spacing) * 10);
-  padding-block: calc(var(--spacing) * 10);
-  padding-inline: calc(var(--spacing) * 12);
-  max-width: 100%;
+  position: relative;
+  width: 1440px;
+  height: 3367px;
   margin-inline: auto;
+  overflow: hidden;
+  background: var(--color-surface);
+  color: var(--color-text);
 }
-.page-Home__header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: calc(var(--spacing) * 4);
-  flex-wrap: wrap;
-}
-.page-Home__hero {
-  display: grid;
-  gap: calc(var(--spacing) * 4);
-  padding-block: calc(var(--spacing) * 8);
-}
-.page-Home__stays {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: calc(var(--spacing) * 6);
-}
-.page-Home__reservations {
-  display: grid;
-  gap: calc(var(--spacing) * 4);
-}
-.page-Home__inspiration {
-  display: grid;
-  gap: calc(var(--spacing) * 4);
-}
+
+.page-Home__nav,
+.page-Home__hero,
+.page-Home__reservations,
+.page-Home__stays,
 .page-Home__footer {
-  display: flex;
-  align-items: center;
-  gap: calc(var(--spacing) * 4);
-  flex-wrap: wrap;
+  position: absolute;
+}
+
+.page-Home__nav {
+  inset: 0 auto auto 0;
+  width: 1440px;
+  height: 80px;
+}
+
+.page-Home__hero {
+  inset: 80px auto auto 0;
+  width: 1440px;
+  height: 426px;
+}
+
+.page-Home__reservations {
+  inset: 586px auto auto 80px;
+  width: 1513px;
+  height: 165px;
+}
+
+.page-Home__stays {
+  inset: 831px auto auto 80px;
+  width: 1280px;
+  height: 1356px;
+}
+
+.page-Home__footer {
+  inset: 2267px auto auto 0;
+  width: 1440px;
+  height: 1100px;
 }
