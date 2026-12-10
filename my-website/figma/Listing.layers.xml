@@ -443,8 +443,8 @@
             <frame id="320:3340" name="Button - Listing image 2" x="0" y="0" width="310.8571472167969" height="283.6428527832031">
               <frame id="320:3341" name="Image" x="0" y="0" width="310.8571472167969" height="283.6428527832031" />
             </frame>
-            <frame id="320:3342" name="Container" x="0.00003487723370199092" y="283.6428527832031" width="310.8571472167969" height="283.6428527832031">
-              <frame id="320:3343" name="Button - Listing image 3" x="0.00003487723370199092" y="9.142861366271973" width="310.8571472167969" height="274.5">
+            <frame id="320:3342" name="Container" x="0" y="283.6428527832031" width="310.8571472167969" height="283.6428527832031">
+              <frame id="320:3343" name="Button - Listing image 3" x="0" y="9.142852783203125" width="310.8571472167969" height="274.5">
                 <frame id="320:3344" name="Image" x="0" y="0" width="310.8571472167969" height="274.5" />
               </frame>
             </frame>
@@ -456,7 +456,7 @@
               <frame id="320:3348" name="Image" x="0" y="0" width="310.8571472167969" height="283.6428527832031" />
             </frame>
             <frame id="320:3349" name="Container" x="0.00003487723006401211" y="283.6428527832031" width="310.8571472167969" height="283.6428527832031">
-              <frame id="320:3350" name="Button - Listing image 5" x="0.00003487723006401211" y="9.142861366271973" width="310.8571472167969" height="274.5">
+              <frame id="320:3350" name="Button - Listing image 5" x="0" y="9.142852783203125" width="310.8571472167969" height="274.5">
                 <frame id="320:3351" name="Image" x="0" y="0" width="310.8571472167969" height="274.5" />
               </frame>
             </frame>

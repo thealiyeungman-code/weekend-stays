@@ -4,21 +4,38 @@ import { imageUrl } from "@/assets/images";
 const imgHeart = imageUrl("figma-92f9067e4b243ab6132ef22066ea9c990ad650fe")!;
 const imgStar1 = imageUrl("figma-e59de0ebd7be46e0c7e8b0dc2c0d45312756d110")!;
 const imgGroup1 = imageUrl("figma-d94e146fbd38cbce2c9ef4ee4cedd3c2312fb957")!;
+const stayImages = [
+  imageUrl("stay-card-10")!,
+  imageUrl("stay-card-01")!,
+  imageUrl("stay-card-02")!,
+  imageUrl("stay-card-03")!,
+  imageUrl("stay-card-04")!,
+  imageUrl("stay-card-05")!,
+  imageUrl("stay-card-06")!,
+  imageUrl("stay-card-01")!,
+  imageUrl("stay-card-07")!,
+  imageUrl("stay-card-02")!,
+  imageUrl("stay-card-08")!,
+  imageUrl("stay-card-09")!,
+];
 
 type CardProps = {
   className?: string;
   cardType?: "Default Card";
   favorite: boolean;
   index: number;
+  image: string;
   onToggleFavorite: () => void;
   visible: boolean;
 };
 
-function Card({ className, favorite, index, onToggleFavorite, visible }: CardProps) {
+function Card({ className, favorite, image, index, onToggleFavorite, visible }: CardProps) {
   return (
     <article className={`${className || "h-[387px] relative w-[303px]"} ${visible ? "" : "invisible"}`} data-node-id="320:2536">
       <a aria-label={`View Groveland, California stay ${index + 1}`} className="absolute inset-0 z-20" href="/listing" />
-      <div className="absolute bg-[#b0b0b0] h-[287px] left-0 rounded-[12px] top-0 w-[303px]" data-node-id="320:2537" data-name="image" />
+      <div className="absolute h-[287px] left-0 overflow-clip rounded-[12px] top-0 w-full" data-node-id="320:2537" data-name="image">
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={image} />
+      </div>
       <button
         aria-label={`${favorite ? "Remove" : "Add"} stay ${index + 1} ${favorite ? "from" : "to"} favorites`}
         aria-pressed={favorite}
@@ -140,6 +157,7 @@ export default function ExactHomeStays({ searchQuery }: ExactHomeStaysProps) {
                   className="flex-[1_0_0] h-[387px] min-w-px relative"
                   favorite={favorites.has(cardIndex)}
                   index={cardIndex}
+                  image={stayImages[cardIndex] ?? stayImages[0]!}
                   key={cardIndex}
                   onToggleFavorite={() => toggleFavorite(cardIndex)}
                   visible={visible}

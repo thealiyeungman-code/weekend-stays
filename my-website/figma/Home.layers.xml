@@ -3,18 +3,26 @@
     <instance id="320:2746" name="Login" x="1111" y="21" width="249" height="38" />
     <instance id="320:2747" name="airbnb-logo" x="80" y="21" width="102" height="32" />
   </frame>
-  <frame id="320:2748" name="Hero" x="0" y="80" width="1440" height="426">
-    <rounded-rectangle id="320:2749" name="Start Your Trip with Airbnb" x="0" y="0" width="1912" height="426" />
-    <frame id="320:2750" name="Frame 1" x="80" y="80" width="1280" height="266">
+  <frame id="320:2748" name="Hero" x="0" y="80" width="1440" height="680">
+    <rounded-rectangle id="320:2749" name="Start Your Trip with Airbnb" x="0" y="0" width="1440" height="680" />
+    <frame id="320:2750" name="Frame 1" x="80" y="80" width="1280" height="551">
       <text id="320:2751" name="Start Your Trip with Airbnb" x="0" y="0" width="1280" height="48" />
-      <frame id="320:2752" name="Tab group" x="0" y="80" width="620" height="92">
+      <frame id="320:2752" name="Tab group" x="0" y="128" width="620" height="92">
         <instance id="320:2753" name="Service tab" x="0" y="-1" width="60" height="94" />
         <instance id="320:2754" name="Service tab" x="140" y="-1" width="60" height="94" />
         <instance id="320:2755" name="Service tab" x="280" y="-1" width="60" height="94" />
         <instance id="320:2756" name="Service tab" x="420" y="-1" width="60" height="94" />
         <instance id="320:2757" name="Service tab" x="560" y="-0.5" width="60" height="93" />
       </frame>
-      <instance id="320:2758" name="Navigation" x="0" y="204" width="1280" height="62" />
+      <frame id="336:2512" name="Frame 6" x="0" y="300" width="1280" height="251">
+        <instance id="320:2758" name="Navigation" x="0" y="0" width="1280" height="62" />
+        <frame id="336:2470" name="Your reservations" x="0" y="86" width="1513" height="165">
+          <instance id="336:2471" name="Callouts" x="0" y="0" width="361" height="165" />
+          <instance id="336:2472" name="Callouts" x="384" y="0" width="361" height="165" />
+          <instance id="336:2473" name="Callouts" x="768" y="0" width="361" height="165" />
+          <instance id="336:2474" name="Callouts" x="1152" y="0" width="361" height="165" />
+        </frame>
+      </frame>
     </frame>
   </frame>
   <frame id="320:2759" name="Stay in seoul selection" x="80" y="831" width="1280" height="1356">
@@ -477,12 +485,6 @@
         </frame>
       </frame>
     </frame>
-  </frame>
-  <frame id="320:3054" name="Your reservations" x="80" y="586" width="1513" height="165">
-    <instance id="320:3055" name="Callouts" x="0" y="0" width="361" height="165" />
-    <instance id="320:3056" name="Callouts" x="384" y="0" width="361" height="165" />
-    <instance id="320:3057" name="Callouts" x="768" y="0" width="361" height="165" />
-    <instance id="320:3058" name="Callouts" x="1152" y="0" width="361" height="165" />
   </frame>
 </frame>
 IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
