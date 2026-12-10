@@ -15,7 +15,7 @@ export default function ExactListingSave() {
             </div>
           </div>
           <p className="[word-break:break-word] font-['Pretendard:Medium'] leading-[18px] not-italic relative shrink-0 text-[#222] text-[14px] text-center tracking-[-0.1504px] whitespace-nowrap" data-node-id="320:3371">
-            저장
+            Save
           </p>
         </div>
       </button>

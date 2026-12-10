@@ -18,7 +18,7 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 const SAMPLE = "The quick brown fox jumps over the lazy dog 0123456789";
-const SAMPLE_KO = "다람쥐 헌 쳇바퀴에 타고파 · The quick brown fox 0123";
+const SAMPLE_KO = "The quick brown fox jumps over the lazy dog 0123";
 const VARIABLE_STEPS = [100, 200, 300, 400, 500, 600, 700, 800, 900];
 
 /** 글꼴 목록 값의 첫 글꼴 이름. 시스템 글꼴이면 null — scripts/assets.mjs 와 같은 규칙. */

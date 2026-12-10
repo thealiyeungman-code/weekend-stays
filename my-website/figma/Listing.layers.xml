@@ -434,17 +434,17 @@
     <frame id="320:3333" name="Container" x="0" y="0" width="1280" height="567.3035888671875">
       <frame id="320:3334" name="Container" x="0" y="0" width="1280" height="640">
         <frame id="320:3335" name="Container" x="0" y="0" width="640" height="640">
-          <frame id="320:3336" name="Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 1" x="0" y="0" width="640" height="567.3035888671875">
+          <frame id="320:3336" name="Button - Listing image 1" x="0" y="0" width="640" height="567.3035888671875">
             <frame id="320:3337" name="Image" x="0" y="0" width="640" height="567.3035888671875" />
           </frame>
         </frame>
         <frame id="320:3338" name="Container" x="640" y="0" width="320" height="640">
           <frame id="320:3339" name="Container" x="9.142857551574707" y="0" width="310.8571472167969" height="567.3035888671875">
-            <frame id="320:3340" name="Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 2" x="0" y="0" width="310.8571472167969" height="283.6428527832031">
+            <frame id="320:3340" name="Button - Listing image 2" x="0" y="0" width="310.8571472167969" height="283.6428527832031">
               <frame id="320:3341" name="Image" x="0" y="0" width="310.8571472167969" height="283.6428527832031" />
             </frame>
             <frame id="320:3342" name="Container" x="0.00003487723370199092" y="283.6428527832031" width="310.8571472167969" height="283.6428527832031">
-              <frame id="320:3343" name="Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 3" x="0.00003487723370199092" y="9.142861366271973" width="310.8571472167969" height="274.5">
+              <frame id="320:3343" name="Button - Listing image 3" x="0.00003487723370199092" y="9.142861366271973" width="310.8571472167969" height="274.5">
                 <frame id="320:3344" name="Image" x="0" y="0" width="310.8571472167969" height="274.5" />
               </frame>
             </frame>
@@ -452,11 +452,11 @@
         </frame>
         <frame id="320:3345" name="Container" x="960" y="0" width="320" height="640">
           <frame id="320:3346" name="Container" x="9.142857551574707" y="0" width="310.8571472167969" height="567.3035888671875">
-            <frame id="320:3347" name="Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 4" x="0" y="0" width="310.8571472167969" height="283.6428527832031">
+            <frame id="320:3347" name="Button - Listing image 4" x="0" y="0" width="310.8571472167969" height="283.6428527832031">
               <frame id="320:3348" name="Image" x="0" y="0" width="310.8571472167969" height="283.6428527832031" />
             </frame>
             <frame id="320:3349" name="Container" x="0.00003487723006401211" y="283.6428527832031" width="310.8571472167969" height="283.6428527832031">
-              <frame id="320:3350" name="Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 5" x="0.00003487723006401211" y="9.142861366271973" width="310.8571472167969" height="274.5">
+              <frame id="320:3350" name="Button - Listing image 5" x="0.00003487723006401211" y="9.142861366271973" width="310.8571472167969" height="274.5">
                 <frame id="320:3351" name="Image" x="0" y="0" width="310.8571472167969" height="274.5" />
               </frame>
             </frame>
@@ -466,7 +466,7 @@
       <frame id="320:3352" name="Button" x="1116.0892333984375" y="503.3035583496094" width="136.48214721679688" height="36.57143020629883">
         <frame id="320:3353" name="Text" x="18.28564453125" y="9.142839431762695" width="100.85714721679688" height="19">
           <frame id="320:3354" name="Container" x="0" y="0.35714244842529297" width="18.285715103149414" height="18.285715103149414" />
-          <text id="320:3356" name="사진 모두 보기" x="22.85714340209961" y="0" width="78" height="19" />
+          <text id="320:3356" name="Show all photos" x="22.85714340209961" y="0" width="78" height="19" />
         </frame>
       </frame>
     </frame>
@@ -478,17 +478,17 @@
         <frame id="320:3361" name="Text:margin" x="0" y="1" width="24" height="16">
           <frame id="320:3362" name="Text" x="0" y="0" width="16" height="16" />
         </frame>
-        <text id="320:3364" name="공유하기" x="24" y="0" width="48" height="18" />
+        <text id="320:3364" name="Share" x="24" y="0" width="48" height="18" />
       </frame>
     </frame>
   </frame>
   <frame id="320:3365" name="Container" x="1291.453125" y="117" width="68.234375" height="34">
-    <frame id="320:3366" name="Button - 위시리스트에 담기" x="12" y="0" width="64.234375" height="34">
+    <frame id="320:3366" name="Button - Add to wishlist" x="12" y="0" width="64.234375" height="34">
       <frame id="320:3367" name="Container" x="8" y="8" width="49" height="18">
         <frame id="320:3368" name="Text:margin" x="0" y="1" width="24" height="16">
           <frame id="320:3369" name="Text" x="0" y="0" width="16" height="16" />
         </frame>
-        <text id="320:3371" name="저장" x="24" y="0" width="25" height="18" />
+        <text id="320:3371" name="Save" x="24" y="0" width="25" height="18" />
       </frame>
     </frame>
   </frame>
@@ -589,7 +589,7 @@
         </frame>
         <frame id="320:3441" name="Container" x="0" y="296" width="653" height="42">
           <frame id="320:3442" name="details-host" x="0" y="0" width="40" height="40">
-            <frame id="320:3443" name="Button - 준구 is a superhost. Learn more about 준구." x="0" y="0" width="40" height="40">
+            <frame id="320:3443" name="Button - Jun-gu is a superhost. Learn more about Jun-gu." x="0" y="0" width="40" height="40">
               <frame id="320:3444" name="Container" x="0" y="0" width="40" height="40">
                 <frame id="320:3445" name="details-" x="0" y="0" width="40" height="40" />
               </frame>
@@ -600,7 +600,7 @@
           </frame>
           <frame id="320:3450" name="Container" x="64" y="0" width="173.734375" height="42">
             <frame id="320:3451" name="Heading 3" x="0" y="0" width="173.734375" height="20">
-              <text id="320:3452" name="Hosted by 준구" x="0" y="0" width="92" height="20" />
+              <text id="320:3452" name="Hosted by Jun-gu" x="0" y="0" width="92" height="20" />
             </frame>
             <frame id="320:3453" name="Container" x="0" y="20" width="173.734375" height="22">
               <text id="320:3454" name="Superhost · 6 years hosting" x="0" y="2" width="178" height="20" />
@@ -693,7 +693,7 @@
               <frame id="320:3507" name="Text" x="0" y="1" width="32" height="16">
                 <frame id="320:3508" name="Container" x="0" y="0" width="16" height="16" />
               </frame>
-              <text id="320:3510" name="리스팅 신고하기" x="32" y="0" width="88" height="18" />
+              <text id="320:3510" name="Report listing" x="32" y="0" width="88" height="18" />
             </frame>
           </frame>
         </frame>

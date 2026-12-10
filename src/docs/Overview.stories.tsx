@@ -22,7 +22,7 @@ const COVERAGE = {"rows":[{"category":"Typography","total":10,"haveCount":2,"hav
 };
 
 const meta = {
-  title: "Overview/컴포넌트",
+  title: "Overview/Components",
   parameters: { layout: "fullscreen", options: { showPanel: false } },
 } satisfies Meta;
 
@@ -150,6 +150,6 @@ function CatalogPage() {
 }
 
 export const Catalog: Story = {
-  name: "카탈로그",
+  name: "Catalog",
   render: () => <CatalogPage />,
 };

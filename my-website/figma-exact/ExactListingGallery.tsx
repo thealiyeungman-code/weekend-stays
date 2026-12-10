@@ -13,7 +13,7 @@ export default function ExactListingGallery() {
       <div className="content-stretch flex flex-col h-[567.304px] items-start max-h-[567.3143310546875px] min-h-[342.8571472167969px] overflow-clip relative shrink-0 w-full" data-node-id="320:3333" data-name="Container">
         <div className="h-[640px] relative shrink-0 w-full" data-node-id="320:3334" data-name="Container">
           <div className="absolute content-stretch flex flex-col items-start left-0 size-[640px] top-0" data-node-id="320:3335" data-name="Container">
-            <div className="bg-[rgba(34,34,34,0.1)] content-stretch flex flex-col h-[567.304px] items-start max-h-[567.3143310546875px] min-h-[342.8571472167969px] relative shrink-0 w-full" data-node-id="320:3336" data-name="Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 1">
+            <div className="bg-[rgba(34,34,34,0.1)] content-stretch flex flex-col h-[567.304px] items-start max-h-[567.3143310546875px] min-h-[342.8571472167969px] relative shrink-0 w-full" data-node-id="320:3336" data-name="Button - Listing image 1">
               <div className="h-[567.304px] relative shrink-0 w-[640px]" data-node-id="320:3337" data-name="Image">
                 <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage} />
               </div>
@@ -21,13 +21,13 @@ export default function ExactListingGallery() {
           </div>
           <div className="absolute content-stretch flex flex-col h-[640px] items-start left-[640px] pl-[9.143px] top-0 w-[320px]" data-node-id="320:3338" data-name="Container">
             <div className="content-stretch flex flex-col h-[567.304px] items-start max-h-[567.3143310546875px] min-h-[342.8571472167969px] relative shrink-0 w-[310.857px]" data-node-id="320:3339" data-name="Container">
-              <div className="bg-[rgba(34,34,34,0.1)] content-stretch flex flex-col h-[283.643px] items-start relative shrink-0 w-full" data-node-id="320:3340" data-name="Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 2">
+              <div className="bg-[rgba(34,34,34,0.1)] content-stretch flex flex-col h-[283.643px] items-start relative shrink-0 w-full" data-node-id="320:3340" data-name="Button - Listing image 2">
                 <div className="h-[283.643px] relative shrink-0 w-[310.857px]" data-node-id="320:3341" data-name="Image">
                   <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage1} />
                 </div>
               </div>
               <div className="content-stretch flex flex-col h-[283.643px] items-start pt-[9.143px] relative shrink-0" data-node-id="320:3342" data-name="Container">
-                <div className="bg-[rgba(34,34,34,0.1)] content-stretch flex flex-col h-[274.5px] items-start relative shrink-0 w-[310.857px]" data-node-id="320:3343" data-name="Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 3">
+                <div className="bg-[rgba(34,34,34,0.1)] content-stretch flex flex-col h-[274.5px] items-start relative shrink-0 w-[310.857px]" data-node-id="320:3343" data-name="Button - Listing image 3">
                   <div className="h-[274.5px] relative shrink-0 w-[310.857px]" data-node-id="320:3344" data-name="Image">
                     <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage2} />
                   </div>
@@ -37,13 +37,13 @@ export default function ExactListingGallery() {
           </div>
           <div className="absolute content-stretch flex flex-col h-[640px] items-start left-[960px] pl-[9.143px] top-0 w-[320px]" data-node-id="320:3345" data-name="Container">
             <div className="content-stretch flex flex-col h-[567.304px] items-start max-h-[567.3143310546875px] min-h-[342.8571472167969px] relative shrink-0 w-[310.857px]" data-node-id="320:3346" data-name="Container">
-              <div className="bg-[rgba(34,34,34,0.1)] content-stretch flex flex-col h-[283.643px] items-start relative shrink-0 w-full" data-node-id="320:3347" data-name="Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 4">
+              <div className="bg-[rgba(34,34,34,0.1)] content-stretch flex flex-col h-[283.643px] items-start relative shrink-0 w-full" data-node-id="320:3347" data-name="Button - Listing image 4">
                 <div className="h-[283.643px] relative shrink-0 w-[310.857px]" data-node-id="320:3348" data-name="Image">
                   <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage3} />
                 </div>
               </div>
               <div className="content-stretch flex flex-col h-[283.643px] items-start pt-[9.143px] relative shrink-0" data-node-id="320:3349" data-name="Container">
-                <div className="bg-[rgba(34,34,34,0.1)] content-stretch flex flex-col h-[274.5px] items-start relative shrink-0 w-[310.857px]" data-node-id="320:3350" data-name="Button - 서면/전포역5분/최대8인/프라이빗독채/계단없음/조용한숙소/사잇길 이미지 5">
+                <div className="bg-[rgba(34,34,34,0.1)] content-stretch flex flex-col h-[274.5px] items-start relative shrink-0 w-[310.857px]" data-node-id="320:3350" data-name="Button - Listing image 5">
                   <div className="h-[274.5px] relative shrink-0 w-[310.857px]" data-node-id="320:3351" data-name="Image">
                     <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage4} />
                   </div>
@@ -58,7 +58,7 @@ export default function ExactListingGallery() {
               <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgContainer} />
             </div>
             <p className="[word-break:break-word] font-['Pretendard:Medium'] leading-[18.286px] not-italic relative shrink-0 text-[#222] text-[13.714px] text-center whitespace-nowrap" data-node-id="320:3356">
-              사진 모두 보기
+              Show all photos
             </p>
           </div>
         </div>

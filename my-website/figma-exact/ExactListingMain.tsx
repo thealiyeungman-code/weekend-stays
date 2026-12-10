@@ -345,7 +345,7 @@ export default function ExactListingMain() {
           </div>
           <div className="content-stretch flex gap-[24px] items-start relative shrink-0 w-full" data-node-id="320:3441" data-name="Container">
             <div className="content-stretch flex flex-col items-start relative shrink-0 size-[40px]" data-node-id="320:3442" data-name="details-host">
-              <div className="content-stretch flex flex-col h-[40px] items-start justify-center relative rounded-[20px] shrink-0 w-full" data-node-id="320:3443" data-name="Button - 준구 is a superhost. Learn more about 준구.">
+              <div className="content-stretch flex flex-col h-[40px] items-start justify-center relative rounded-[20px] shrink-0 w-full" data-node-id="320:3443" data-name="Button - Jun-gu is a superhost. Learn more about Jun-gu.">
                 <div className="bg-[#ddd] content-stretch flex flex-col h-[40px] items-start overflow-clip relative rounded-[20px] shrink-0 w-full" data-node-id="320:3444" data-name="Container">
                   <div className="h-[40px] relative shrink-0 w-full" data-node-id="320:3445" data-name="details-">
                     <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgDetails2} />
@@ -361,7 +361,7 @@ export default function ExactListingMain() {
             <div className="content-stretch flex flex-col items-start relative shrink-0 w-[173.734px]" data-node-id="320:3450" data-name="Container">
               <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="320:3451" data-name="Heading 3">
                 <p className="[word-break:break-word] font-['Pretendard:Medium'] leading-[20px] not-italic relative shrink-0 text-[#222] text-[14px] tracking-[-0.1504px] whitespace-nowrap" data-node-id="320:3452">
-                  Hosted by 준구
+                  Hosted by Jun-gu
                 </p>
               </div>
               <div className="content-stretch flex flex-col h-[22px] items-start pt-[2px] relative shrink-0 w-[173.734px]" data-node-id="320:3453" data-name="Container">
@@ -458,9 +458,9 @@ export default function ExactListingMain() {
               <p className="font-['Airbnb_Cereal_VF:Regular'] leading-[22px] mb-0 not-italic text-[16px]">​+ The props/supplies provided in STAY 2572 are items that the host lives and uses directly. Please note that you are responsible for reimbursement/recovery in the event of theft/damage.</p>
               <p className="leading-[22px] mb-0 text-[16px]">​</p>
               <p className="font-['Pretendard:Medium'] leading-[22px] mb-0 not-italic text-[16px]">Registration details</p>
-              <p className="font-['Airbnb_Cereal_VF:Regular'] leading-[22px] mb-0 not-italic text-[16px]">Region of Issuance: 강원도, 강릉시</p>
-              <p className="font-['Airbnb_Cereal_VF:Regular'] leading-[22px] mb-0 not-italic text-[16px]">Licence Type: 외국인관광도시민박업</p>
-              <p className="font-['Airbnb_Cereal_VF:Regular'] leading-[22px] not-italic text-[16px]">Licence Number: 제2022-15호</p>
+              <p className="font-['Airbnb_Cereal_VF:Regular'] leading-[22px] mb-0 not-italic text-[16px]">Region of Issuance: Gangwon-do, Gangneung-si</p>
+              <p className="font-['Airbnb_Cereal_VF:Regular'] leading-[22px] mb-0 not-italic text-[16px]">Licence Type: Foreign Tourist Urban Homestay Business</p>
+              <p className="font-['Airbnb_Cereal_VF:Regular'] leading-[22px] not-italic text-[16px]">Licence Number: No. 2022-15</p>
             </div>
           </div>
           <div className="content-stretch flex flex-col items-start pt-[16px] relative shrink-0 w-full" data-node-id="320:3473" data-name="Container:margin">
@@ -538,7 +538,7 @@ export default function ExactListingMain() {
                   </div>
                 </div>
                 <p className="[word-break:break-word] font-['Pretendard:Medium'] leading-[18px] not-italic relative shrink-0 text-[#6c6c6c] text-[14px] text-center tracking-[-0.1504px] whitespace-nowrap" data-node-id="320:3510">
-                  리스팅 신고하기
+                  Report listing
                 </p>
               </div>
             </div>

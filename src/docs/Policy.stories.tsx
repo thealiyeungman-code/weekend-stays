@@ -15,7 +15,7 @@ const STRICT = false;
 const AI = {"enabled":false,"model":""};
 
 const meta = {
-  title: "Policy/정책",
+  title: "Policy/Overview",
   parameters: { layout: "fullscreen", options: { showPanel: false } },
 } satisfies Meta;
 
@@ -68,7 +68,7 @@ function OwnershipPage() {
 }
 
 export const Ownership: Story = {
-  name: "소유권",
+  name: "Ownership",
   render: () => <OwnershipPage />,
 };
 
@@ -117,7 +117,7 @@ function GuardsPage() {
 }
 
 export const Guards: Story = {
-  name: "가드 규칙",
+  name: "Guard rules",
   render: () => <GuardsPage />,
 };
 
@@ -190,6 +190,6 @@ function SyncPage() {
 }
 
 export const Sync: Story = {
-  name: "동기화 정책",
+  name: "Sync policy",
   render: () => <SyncPage />,
 };
